@@ -248,7 +248,7 @@ Cameras from section 7, speed controls, sources panel, a recognizable swoosh, an
 
 ## 10. Preset evaluation (what to record)
 
-This project is also a test run of the oh-my-opencode-slim preset: GPT-6.2 Astra as orchestrator and at the Oracle review gates, and GPT-6.2 Sol as implementer/fixer. Those names are for the evaluation note. Do not hardcode model IDs in the code, the plan pasted into OpenCode, or commits. Refer to roles there.
+This project is also a test run of an OpenCode agent setup. The OpenCode agent and model config is local to each machine and is not tracked in this repository. Do not hardcode model IDs in the code, the plan pasted into OpenCode, or commits. Refer to roles there.
 
 At the end of each stage and at the end of the project, Cristian or the orchestrator leaves a note (in the README or in `NOTES-EVAL.md`) with:
 
